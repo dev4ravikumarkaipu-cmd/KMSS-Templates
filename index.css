@@ -343,3 +343,40 @@ footer{ max-width: 1200px; margin: 28px auto; padding: 0 20px 40px; color: var(-
 .card {
   cursor: pointer;
 } */
+
+@media (max-width: 768px) {
+  header .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .brand {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .nav-search {
+    width: 100%;
+  }
+
+  .nav-search input {
+    width: 100%;
+  }
+
+  .header-actions {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Make logo smaller on very small screens */
+  .brand img {
+    height: 50px !important;
+  }
+
+  .header-actions {
+    justify-content: center;
+  }
+}
